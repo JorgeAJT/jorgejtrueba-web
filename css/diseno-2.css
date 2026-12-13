@@ -1,0 +1,127 @@
+/* ============================================================
+   Diseño 2: noche editorial (se carga después de styles.css)
+   Fondo carbón, foto a sangre y nombre en letra condensada.
+   ============================================================ */
+:root {
+  --accent: #f2994a;
+  --text: #f2efea;
+  --muted: #a19d97;
+  --line: #2c2b29;
+  --bg: #151514;
+  --bg-alt: #1d1c1b;
+  --dark: #0c0c0b;
+  --hero-bg: #020b0a;       /* el mismo negro de la foto de portada */
+  --display: "Bebas Neue", Impact, sans-serif;
+}
+
+/* Cabecera */
+.header { background: rgba(2, 11, 10, 0.9); }
+.logo { font-family: var(--display); font-weight: 400; font-size: 1.5rem; letter-spacing: 0.06em; }
+.logo::after { content: "."; color: var(--accent); }
+.nav a:hover { color: var(--accent); }
+
+/* Botones */
+.btn { border-color: var(--accent); }
+.btn-primary { background: var(--accent); color: #151514; }
+.btn-primary:hover { background: var(--text); border-color: var(--text); }
+.btn-ghost { border-color: var(--muted); }
+
+/* Hero: foto entera a la derecha, fundida con el fondo, y nombre encima */
+.hero2 {
+  position: relative;
+  min-height: max(560px, 100vh);
+  min-height: max(560px, 100svh);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--hero-bg);
+}
+.hero2-photo {
+  position: absolute;
+  right: 6%; bottom: 0;
+  width: min(62%, calc((100vh - var(--header-h)) * 0.783));
+  width: min(62%, calc((100svh - var(--header-h)) * 0.783));
+  aspect-ratio: 1600 / 2043;
+}
+.hero2-photo img { width: 100%; height: 100%; object-fit: cover; }
+.hero2-photo::after {
+  content: "";
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(to right, var(--hero-bg) 0, transparent 18%, transparent 84%, var(--hero-bg) 100%),
+    linear-gradient(to bottom, var(--hero-bg) 0, transparent 14%, transparent 92%, var(--hero-bg) 100%);
+}
+.hero2-text { position: relative; padding: calc(var(--header-h) + 24px) var(--gutter) 48px; }
+.hero2 h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(6rem, 17vw, 15rem);
+  line-height: 0.86;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.hero2 h1 span {
+  display: block;
+  margin-top: 0.12em;
+  font-size: 0.34em;
+  letter-spacing: 0.04em;
+  color: var(--text);
+}
+.hero2-sub { max-width: 320px; margin: 24px 0 28px; color: var(--muted); letter-spacing: 0.06em; }
+
+/* Secciones */
+.section h2 { font-family: var(--display); font-weight: 400; font-size: clamp(3rem, 7vw, 5.5rem); line-height: 1; }
+.section h2::after { content: ""; display: block; width: 64px; height: 4px; margin-top: 8px; background: var(--accent); }
+.gallery { columns: 3; column-gap: 4px; }
+.gallery-item { margin-bottom: 4px; }
+.gallery-polaroids { columns: 5; }
+.about-text p:not(.eyebrow) { color: #cfcbc5; }
+
+/* Foto del About fundida con el fondo: los bordes se vuelven transparentes */
+.about-image img {
+  -webkit-mask-image: linear-gradient(to right, transparent, rgba(0,0,0,0.35) 4%, rgba(0,0,0,0.8) 9%, #000 15%, #000 85%, rgba(0,0,0,0.8) 91%, rgba(0,0,0,0.35) 96%, transparent),
+                      linear-gradient(to bottom, transparent, rgba(0,0,0,0.35) 3%, rgba(0,0,0,0.8) 7%, #000 12%, #000 88%, rgba(0,0,0,0.8) 93%, rgba(0,0,0,0.35) 97%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, rgba(0,0,0,0.35) 4%, rgba(0,0,0,0.8) 9%, #000 15%, #000 85%, rgba(0,0,0,0.8) 91%, rgba(0,0,0,0.35) 96%, transparent),
+              linear-gradient(to bottom, transparent, rgba(0,0,0,0.35) 3%, rgba(0,0,0,0.8) 7%, #000 12%, #000 88%, rgba(0,0,0,0.8) 93%, rgba(0,0,0,0.35) 97%, transparent);
+  mask-composite: intersect;
+}
+@media (min-width: 821px) {
+  .about { max-width: 1240px; grid-template-columns: 7fr 5fr; gap: clamp(16px, 3vw, 48px); }
+}
+
+.section-dark h2::after { margin-inline: auto; }
+
+/* Controles de la comp card */
+.cc-toggle { border-color: var(--muted); }
+.cc-toggle button.active { background: var(--accent); color: #151514; }
+
+/* Menú móvil y lightbox en oscuro */
+.lightbox { background: rgba(10, 10, 9, 0.97); }
+
+@media (max-width: 1080px) {
+  .nav { background: var(--bg); }
+  .gallery { columns: 3; }
+  .gallery-polaroids { columns: 3; }
+}
+
+@media (max-width: 820px) {
+  .hero2 { display: block; min-height: 0; padding-top: var(--header-h); }
+  .hero2-photo { position: relative; display: block; right: auto; width: 100%; max-width: 520px; margin: 0 auto; }
+  .hero2-text { margin-top: -12px; padding-top: 0; }
+  .hero2 h1 { font-size: 30vw; }
+  
+@media (max-width: 600px) {
+  .logo { font-size: 1.2rem; }
+  .gallery, .gallery-polaroids { columns: 2; }
+}
+
+@media (max-width: 380px) {
+  .logo { font-size: 1.05rem; }
+}
+
+/* Móvil en horizontal a dos columnas: la foto empieza arriba para que se vea la cara */
+@media (max-height: 500px) and (min-width: 821px) {
+  .hero2-photo { top: var(--header-h); bottom: auto; width: 40%; }
+}

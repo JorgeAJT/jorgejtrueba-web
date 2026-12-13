@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jorge Jiménez Trueba · Model</title>
+  <meta name="description" content="Jorge Jiménez Trueba – Spain-based model. Portfolio, polaroids, measurements and comp card.">
+
+  <!-- Open Graph: preview when the link is shared (WhatsApp, email, LinkedIn…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jorge Jiménez Trueba · Model">
+  <meta property="og:description" content="Portfolio, polaroids, measurements and comp card.">
+  <meta property="og:url" content="https://jorgejtrueba.com/">
+  <meta property="og:image" content="https://jorgejtrueba.com/assets/img/hero.jpg?v=13">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=13">
+  <link rel="stylesheet" href="css/diseno-2.css?v=13">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <a href="#top" class="logo">Jorge Jiménez Trueba</a>
+
+    <nav class="nav" id="nav">
+      <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="#polaroids" data-i18n="nav.polaroids">Polaroids</a>
+      <a href="#compcard" data-i18n="nav.compcard">Comp card</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en" aria-label="English" title="English">
+          <svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uk-c"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="uk-t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#uk-c)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk-t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>
+        </button>
+        <button type="button" class="lang-btn" data-lang="es" aria-label="Español" title="Español">
+          <svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="30" fill="#AA151B"/><rect y="7.5" width="60" height="15" fill="#F1BF00"/></svg>
+        </button>
+      </div>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero2">
+      <picture class="hero2-photo">
+        <source srcset="assets/img/hero.webp?v=13" type="image/webp">
+        <img src="assets/img/hero.jpg?v=13" alt="Jorge Jiménez Trueba" fetchpriority="high">
+      </picture>
+      <div class="hero2-text">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Model</p>
+        <h1>Jorge<span>Jiménez Trueba</span></h1>
+        <p class="hero2-sub" data-i18n="contact.sub">Based in Spain · Available to travel</p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary" data-i18n="hero.cta">View portfolio</a>
+          <a href="#compcard" class="btn btn-ghost" data-i18n="cta.compcard">Comp card</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <section class="section" id="portfolio">
+      <div class="section-head">
+        <h2 data-i18n="portfolio.title">Portfolio</h2>
+      </div>
+      <div class="gallery" id="portfolioGallery"></div>
+    </section>
+
+    <!-- ===== POLAROIDS ===== -->
+    <section class="section section-alt" id="polaroids">
+      <div class="section-head">
+        <h2 data-i18n="polaroids.title">Polaroids</h2>
+        <p class="section-note" data-i18n="polaroids.note">Unretouched digitals · Updated October 2026</p>
+      </div>
+      <div class="gallery gallery-polaroids" id="polaroidsGallery"></div>
+    </section>
+
+    <!-- ===== COMP CARD ===== -->
+    <section class="section" id="compcard">
+      <div class="section-head">
+        <h2 data-i18n="cc.title">Comp card</h2>
+        <p class="section-note" data-i18n="cc.note"></p>
+      </div>
+
+      <div class="cc-controls">
+        <div class="cc-group">
+          <span class="cc-label" data-i18n="cc.units">Units</span>
+          <div class="cc-toggle" role="group">
+            <button type="button" data-group="units" data-value="cm">cm</button>
+            <button type="button" data-group="units" data-value="in">in</button>
+          </div>
+        </div>
+        <div class="cc-group">
+          <span class="cc-label" data-i18n="cc.sizes">Sizes</span>
+          <div class="cc-toggle" role="group">
+            <button type="button" data-group="sizes" data-value="eu">EU</button>
+            <button type="button" data-group="sizes" data-value="uk">UK</button>
+            <button type="button" data-group="sizes" data-value="us">US</button>
+          </div>
+        </div>
+        <button type="button" class="btn btn-primary cc-download" data-cc-download data-i18n="cc.download">Download PDF</button>
+      </div>
+
+      <div class="cc-wrap"><div class="compcard" id="compCard"></div></div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="about">
+        <div class="about-image">
+          <picture>
+            <source srcset="assets/img/about-me.webp" type="image/webp">
+            <img src="assets/img/about-me.jpg" alt="Jorge Jiménez Trueba" loading="lazy">
+          </picture>
+        </div>
+        <div class="about-text">
+          <p class="eyebrow" data-i18n="about.eyebrow">About me</p>
+          <h2 data-i18n="about.title">Hi, I'm Jorge</h2>
+          <p data-i18n="about.p1"></p>
+          <p data-i18n="about.p2"></p>
+          <ul class="tags">
+            <li data-i18n="about.tag1">Commercial</li>
+            <li data-i18n="about.tag2">Fitness</li>
+            <li data-i18n="about.tag3">Film &amp; TV</li>
+            <li data-i18n="about.tag4">Content creation</li>
+          </ul>
+          <a href="#compcard" class="btn btn-primary" data-i18n="about.download">Comp card</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section-dark" id="contact">
+      <p class="eyebrow" data-i18n="contact.eyebrow">Bookings &amp; enquiries</p>
+      <h2 data-i18n="contact.title">Let's work together</h2>
+      <p class="contact-sub" data-i18n="contact.sub">Based in Spain · Available to travel</p>
+      <div class="contact-grid">
+        <ul class="contact-list" id="contactList"></ul>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3 data-i18n="form.title">Send a message</h3>
+          <input type="text" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label><span data-i18n="form.name">Name</span>
+            <input type="text" name="name" required autocomplete="name"></label>
+          <label><span data-i18n="form.email">Email</span>
+            <input type="email" name="email" required autocomplete="email"></label>
+          <label><span data-i18n="form.topic">Enquiry</span>
+            <select name="topic">
+              <option value="Casting" data-i18n="form.t.casting">Casting</option>
+              <option value="Campaign" data-i18n="form.t.campaign">Campaign / brand</option>
+              <option value="Agency" data-i18n="form.t.agency">Agency</option>
+              <option value="Other" data-i18n="form.t.other">Other</option>
+            </select></label>
+          <label><span data-i18n="form.message">Message</span>
+            <textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn btn-primary" data-i18n="form.send">Send message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Jorge Jiménez Trueba</p>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog">
+    <button type="button" class="lb-close" aria-label="Close">&times;</button>
+    <button type="button" class="lb-prev" aria-label="Previous">&#8249;</button>
+    <img class="lb-img" alt="">
+    <button type="button" class="lb-next" aria-label="Next">&#8250;</button>
+    <span class="lb-count"></span>
+  </div>
+
+  <script src="js/vendor/jspdf.umd.min.js"></script>
+  <script src="js/i18n.js?v=13"></script>
+  <script src="js/compcard.js?v=13"></script>
+  <script src="js/main.js?v=13"></script>
+</body>
+</html>
