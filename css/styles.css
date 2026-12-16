@@ -535,7 +535,8 @@ button { font: inherit; cursor: pointer; }
 .cc-rows div:nth-child(3) { --i: 2; } .cc-rows div:nth-child(4) { --i: 3; }
 .cc-rows div:nth-child(5) { --i: 4; } .cc-rows div:nth-child(6) { --i: 5; }
 .cc-rows div:nth-child(7) { --i: 6; } .cc-rows div:nth-child(8) { --i: 7; }
-.cc-rows div:nth-child(9) { --i: 8; }
+.cc-rows div:nth-child(9) { --i: 8; } .cc-rows div:nth-child(10) { --i: 9; }
+.cc-rows div:nth-child(11) { --i: 10; }
 .cc-rows dt { font-weight: 600; }
 .cc-rows dd { margin: 0; font-weight: 400; }
 .cc-photo { position: absolute; overflow: hidden; }

@@ -34,6 +34,8 @@ function compCardRows(opts = {}) {
   const len = (v) => v;
   return [
     { label: t("cc.age"), value: String(d.age) },
+    { label: t("cc.hair"), value: t(d.hairKey) },
+    { label: t("cc.eyes"), value: t(d.eyesKey) },
     { label: t("cc.height"), value: len(d.height[units]) },
     { label: t("cc.chest"), value: len(d.chest[units]) },
     { label: t("cc.waist"), value: len(d.waist[units]) },
@@ -44,14 +46,6 @@ function compCardRows(opts = {}) {
     { label: t("cc.trousers"), value: `${pre} ${d.trousers[sizes]}` },
   ];
 }
-// Filas extra solo para el hero de la web (no están en la comp card)
-function heroExtraRows() {
-  return [
-    { label: t("cc.hair"), value: t(CC_DATA.hairKey) },
-    { label: t("cc.eyes"), value: t(CC_DATA.eyesKey) },
-  ];
-}
-
 // ---------- Estado persistente y reactivo ----------
 function loadCompCardState() {
   const q = new URLSearchParams(location.search);

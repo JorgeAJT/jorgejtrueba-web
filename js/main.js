@@ -77,7 +77,7 @@ function initialLanguage() {
 function renderStats() {
   const list = document.getElementById("stats");
   if (!list) return;   // el diseño principal no la muestra
-  list.innerHTML = compCardRows().concat(heroExtraRows())
+  list.innerHTML = compCardRows()
     .map((r) => `<div><dt>${r.label}</dt><dd>${r.value}</dd></div>`)
     .join("");
 }
